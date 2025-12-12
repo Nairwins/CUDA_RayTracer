@@ -1,6 +1,8 @@
 #include <iostream>
 #include <time.h>
 #include <float.h>
+#include <cuda.h>
+#include <cuda_runtime.h>
 #include <curand_kernel.h>
 
 
